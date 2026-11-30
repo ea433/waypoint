@@ -16,6 +16,7 @@ NASA GLDAS Noah 1.0° monthly (v2.0 rainfall, v2.1 temperature, snow depth, soil
 - Climate only, no geology: geology-based analogs (Rio Tinto, Mauna Kea) score low
 - No data south of 60°S, so no Antarctica analogs or findings
 - Only 8 labeled analogs: the ML model can't rediscover one-of-a-kind sites (Devon Island, Iceland) in leave-one-out validation
+
 *A more detailed list of to-be improved limitations can be found under Issues.
   
 ## AI use
